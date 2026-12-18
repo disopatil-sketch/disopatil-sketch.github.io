@@ -1,1 +1,1 @@
-# disopatil-sketch.GitHub.io
+# disopatil-sketch.github.io
